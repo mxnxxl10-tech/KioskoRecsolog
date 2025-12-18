@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RECSOLOG</title>
+    <link rel="stylesheet" href="diseño.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="imagenlogo/RECSOLOGO.png" alt="RECSOLOG" id="logoImage">
+            </div>
+            
+            <div class="header-info">
+                <div id="statusBar" class="status-bar" style="display:none;">
+                    <span class="status-indicator">●</span>
+                    Estado: <span id="statusText">cargando...</span>
+                </div>
+                
+                <nav id="mainNav" style="display: none;">
+                    <button id="btnInicio">Inicio</button>
+                    <button id="btnBuscar">Buscar</button>
+                    <span id="adminControls" style="display: none;">
+                        <button id="btnRegistro">Registrar</button>
+                    </span>
+                    <button id="btnCerrarSesion">Cerrar Sesión
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="loginSection">
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Usuario:</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Contraseña:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit">Iniciar Sesión</button>
+                
+            </form>
+        </section>
+
+        <section id="contenido" style="display: none;">
+            <h2>Inicio</h2>
+            <p>Bienvenido a RECSOLOG</p>
+            
+        </section>
+
+        <section id="registroProducto" style="display: none;">
+            <h2>Registro de Producto</h2>
+            <p style="color: #666; font-size: 14px; margin-bottom: 15px;">
+                📊 Conectado a base de datos WMS - Tabla Producto
+            </p>
+            <form id="formProducto">
+                <div class="form-group">
+                    <label for="claveProducto">SKU del Producto: *</label>
+                    <input type="text" id="claveProducto" required placeholder="">
+                </div>
+                
+                <div class="form-group">
+                    <label for="descripcionProducto">Descripción: *</label>
+                    <textarea id="descripcionProducto" required placeholder=""></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="CodigodeBarras">Código de Barras:</label>
+                    <input type="text" id="CodigodeBarras" placeholder="" maxlength="13">
+                </div>
+
+                <div class="form-group">
+                    <label for="ClasificacionABC">Clasificación ABC:</label>
+                    <input type="text" id="ClasificacionABC" placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="Pasillo">Pasillo:</label>
+                    <input type="text" id="Pasillo" placeholder="">
+                </div>
+                  <div class="form-group">
+                    <label for="Lado">Lado:</label>
+                    <input type="text" id="Lado" placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="Segmento">Segmento/Categoría:</label>
+                    <input type="text" id="Segmento" placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="Compania">Compañía:</label>
+                    <input type="text" id="Compania" placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="PosicionX">Posición X:</label>
+                    <input type="text" id="PosicionX" placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="PosicionY">Posición Y:</label>
+                    <input type="text" id="PosicionY" placeholder="">
+                </div>
+                
+                <button type="submit">Registrar Producto</button>
+                <button type="button" onclick="limpiarFormulario()" style="margin-left: 10px; background: #6c757d;">Limpiar</button>
+            </form>
+        </section>
+
+        <section id="buscarProducto" style="display: none;">
+          
+            
+            <div class="form-group">
+                <label for="searchBy">Buscar por:</label>
+                <select id="searchBy"> 
+                    <option value="clave">SKU</option>
+                    <option value="descripcion">Descripción</option>
+                    <option value="ubicacion">Ubicación</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <input type="text" id="searchQuery" placeholder="Buscar Producto..." />
+                <button type="button" id="btnEjecutarBusqueda">Buscar</button>
+                <button type="button" id="btnLimpiarBusqueda" style="margin-left: 10px; background: #ffffff;">Limpiar</button>
+            </div>
+            <div id="resultados"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p> </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+    <script src="web.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,25 @@
+# Archivos de configuración con contraseñas
+.env
+
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Carpetas de build
+dist/
+build/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Ngrok
+ngrok-standalone/ngrok.exe
