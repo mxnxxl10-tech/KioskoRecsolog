@@ -1,0 +1,33 @@
+{
+    "folders": [
+        {
+            "name": "RECSOLOG WMS",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "*.ps1": "powershell",
+            "*.md": "markdown"
+        },
+        "explorer.fileNesting.enabled": true,
+        "explorer.fileNesting.patterns": {
+            "server-wms-real.js": "test-*.js, debug-*.js",
+            "package.json": "package-lock.json, .env, .env.example",
+            "index.html": "web.js, diseño.css",
+            "*.ps1": "*.sh"
+        },
+        "files.exclude": {
+            "node_modules": true,
+            "ngrok-bin": true,
+            "ngrok": true
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "ms-vscode.vscode-json",
+            "ms-vscode.powershell",
+            "ms-vscode.sql-database-projects-extension"
+        ]
+    }
+}

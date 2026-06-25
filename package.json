@@ -1,0 +1,23 @@
+{
+  "name": "recsolog-static-server",
+  "version": "1.0.0",
+  "description": "Static server to serve RECSOLOG site and allow LAN/public access",
+  "main": "server-wms-real.js",
+  "scripts": {
+    "start": "node server-wms-real.js",
+    "start:static": "node server_static.js"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.13.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "mssql": "^12.1.0",
+    "mysql2": "^3.15.3",
+    "semver": "^7.7.4"
+  },
+  "devDependencies": {
+    "localtunnel": "^2.0.2",
+    "ngrok": "^5.0.0-beta.2"
+  }
+}
